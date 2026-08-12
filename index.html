@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quebra-Cabeça Drag & Drop</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🧩 Quebra-Cabeça</h1>
+
+        <p class="instrucao">
+            Arraste as peças para colocá-las no lugar correto!
+        </p>
+
+        <div class="info">
+            <div>
+                <span>⏱️ Tempo</span>
+                <strong id="tempo">00:00</strong>
+            </div>
+
+            <div>
+                <span>🔄 Movimentos</span>
+                <strong id="movimentos">0</strong>
+            </div>
+        </div>
+
+        <div id="tabuleiro" class="tabuleiro"></div>
+
+        <button id="embaralhar">
+            🔀 Embaralhar
+        </button>
+
+        <div id="mensagem" class="mensagem"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
